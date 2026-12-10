@@ -83,24 +83,21 @@
         {{ generate_script("pre-script", [azspice_base,
                                           azspice_compiler_gnu]) }}
 
-    [[AZSPICE_TECH_BASE]]
+    [[AZSPICE_TECH_TESTS]]
         inherit=AZSPICE_BASE
         [[[directives]]]
             --export=NONE
-
-    [[AZSPICE_TECH_TESTS]]
-        inherit=AZSPICE_TECH_BASE
 
     [[AZSPICE_TECH_TESTS_GNU]]
         inherit=AZSPICE_TECH_TESTS,AZSPICE_GNU
         {{ generate_script("pre-script", [azspice_base, azspice_compiler_gnu]) }}
 
     [[AZSPICE_TECH]]
-        inherit=AZSPICE_TECH_BASE
+        inherit=AZSPICE_BASE
         {{ generate_script("pre-script", [azspice_base, azspice_scitools, azspice_tech]) }}
 
     [[AZSPICE_PLOT]]
-        inherit=AZSPICE_TECH_BASE
+        inherit=AZSPICE_TECH
         {{ generate_script("pre-script", [azspice_scitools]) }}
 
     [[AZSPICE_CHECK]]
