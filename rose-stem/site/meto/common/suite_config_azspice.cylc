@@ -113,6 +113,6 @@
             PLATFORM_SYNC = false
 
     [[AZSPICE_HOUSEKEEPING]]
-        inherit=AZSPICE_TECH_BASE
+        inherit=AZSPICE_TECH
 
 {% do LOG.debug("Finished in meto/common/suite_config_azspice.cylc") %}
